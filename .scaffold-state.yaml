@@ -1,0 +1,21 @@
+scaffold_version: 1.0.0
+created_at: '2026-08-19T15:34:23Z'
+updated_at: '2026-08-19T15:34:53Z'
+project:
+  name: coursework-terraform
+  title: Coursework Terraform
+  description: Treinamento em Terraform
+  domain: infrastructure
+  language: python
+  github_repo: git@github.com:yvesmarinho/coursework-terraform.git
+  ai_assistant: claude
+paths:
+  target_dir: /home/yves_marinho/Documentos/DevOps/Coursework
+  shared_dir: /home/yves_marinho/Documentos/DevOps/.copilot-shared
+profiles_applied:
+- devops-infrastructure
+- devops-programming
+- devops-analysis
+- devops-security
+template_versions: {}
+template_bases: {}

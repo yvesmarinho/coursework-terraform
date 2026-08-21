@@ -66,3 +66,20 @@ tmp/*
 !.session-index/README.md
 .session-time/*
 !.session-time/README.md
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+*.tfvars.json
+!example.tfvars
+.terraformrc
+terraform.rc
